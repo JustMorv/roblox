@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 
 <html lang="ru">
 
@@ -179,5 +179,26 @@
         <button id="off">Выключить</button>
 
     </div>
+
+    <script>
+        let name =  document.querySelector("#name")
+        let status = document.querySelector("#status")
+        let energy = document.querySelector("#energy")
+
+
+        let btnBlue = document.querySelector("#blue")
+
+        let power = 0
+
+        function turnOn(){
+            name.textContent = "я включён"
+            status.textContent = "Работает"
+        }
+
+        btnBlue.addEventListener("click",turnOn)
+
+
+        
+    </script>
 
 </body>
